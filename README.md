@@ -79,6 +79,7 @@ Expo Go is useful for layout iteration, but test the full Santa flow on real iOS
 ├── PRIVACY_POLICY.md                 # publish this at the configured HTTPS URL
 ├── SUPPORT.md                        # publish this at the configured HTTPS URL
 ├── docs/APP_STORE_METADATA.md        # listing copy, review notes, privacy answers
+├── docs/APP_STORE_DEPLOYMENT_GUIDE.md# Windows-to-App-Store button-by-button guide
 └── __tests__/                        # unit/component test coverage
 ```
 
