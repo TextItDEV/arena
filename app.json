@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Santa Call",
+    "slug": "santa-call",
+    "version": "1.0.0",
+    "description": "A clearly fictional, offline Santa pretend-call experience for families.",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "santacall",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F1E7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.patrick.santacall",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Santa Call uses Face ID to protect your private wish list on this device. Your biometric data never leaves your device."
+      }
+    },
+    "android": {
+      "package": "com.patrick.santacall",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F8F1E7"
+      },
+      "permissions": ["VIBRATE", "POST_NOTIFICATIONS"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Santa Call uses Face ID to protect your private wish list on this device. Your biometric data never leaves your device."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#D94F50",
+          "sounds": ["./assets/audio/ringtone.wav"]
+        }
+      ]
+    ],
+    "extra": {
+      "privacyPolicyUrl": "https://YOUR-DOMAIN.example/santa-call/privacy",
+      "supportUrl": "https://YOUR-DOMAIN.example/santa-call/support",
+      "supportEmail": "textitbetatesters@gmail.com",
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}
